@@ -1,0 +1,16 @@
+A previous implementation of this hello-world task already exists. Read SPEC.md and the prior review in .loop/round-1/REVIEW.md.
+
+Your job: fix any real problems in the code or tests so the project fully matches SPEC.md.
+
+Rules:
+- You may only create or edit files under src/ and tests/.
+- Do not modify SPEC.md, .loop/, git history, or any other paths.
+- Do not run the test suite yourself.
+- Do not install packages.
+
+About the prior review:
+- If an issue is a genuine SPEC.md mismatch in src/ or tests/, fix it.
+- If an issue is about .loop/ logs, help text, prompts, or other orchestrator bookkeeping files that you did not write, ignore it. Those files are maintained by the loop, not by you. Do not try to delete or move them.
+- If the implementation and tests already satisfy SPEC.md and no src/tests changes are needed, make no file changes and say so.
+
+When finished, briefly state what you changed, or that no changes were needed.

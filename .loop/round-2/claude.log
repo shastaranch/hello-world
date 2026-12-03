@@ -1,0 +1,8 @@
+No changes were needed. `src/hello.py` and `tests/test_hello.py` already do everything SPEC.md asks for.
+
+- **`hello()`:** it strips surrounding whitespace, falls back to "World" when the name is missing, empty or only spaces, and `hello()` returns `"Hello, World!"`.
+- **Command line:** `python3 -m src.hello` with no arguments prints `Hello, World!` and a newline. With several arguments it joins them with single spaces, so `Ada Lovelace` prints `Hello, Ada Lovelace!`.
+- **Tests:** they use `unittest`, and `src/__init__.py` and `tests/__init__.py` both exist. All 7 required cases are covered, plus two extra command-line tests (several arguments, and an argument that is only spaces).
+
+The round-1 review failed for one reason: the commit included files under `.loop/`. Those are loop bookkeeping files, so I left them alone, as instructed. The same review said the code and tests otherwise matched the spec, and that all 9 tests passed in that run. I didn't run the tests this time.
+CLAUDE_EXIT=0
