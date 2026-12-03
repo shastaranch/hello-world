@@ -1,0 +1,15 @@
+test_cli_multiple_args_joined (test_hello.TestHelloCLI.test_cli_multiple_args_joined) ... ok
+test_cli_no_args (test_hello.TestHelloCLI.test_cli_no_args) ... ok
+test_cli_whitespace_arg_falls_back_to_world (test_hello.TestHelloCLI.test_cli_whitespace_arg_falls_back_to_world) ... ok
+test_cli_with_name (test_hello.TestHelloCLI.test_cli_with_name) ... ok
+test_default (test_hello.TestHelloFunction.test_default) ... ok
+test_empty_falls_back_to_world (test_hello.TestHelloFunction.test_empty_falls_back_to_world) ... ok
+test_named (test_hello.TestHelloFunction.test_named) ... ok
+test_strips_surrounding_whitespace (test_hello.TestHelloFunction.test_strips_surrounding_whitespace) ... ok
+test_whitespace_only_falls_back_to_world (test_hello.TestHelloFunction.test_whitespace_only_falls_back_to_world) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.107s
+
+OK
+TEST_EXIT=0
