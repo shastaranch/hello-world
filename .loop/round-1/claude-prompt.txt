@@ -1,0 +1,19 @@
+Implement the hello-world task exactly as specified in SPEC.md in this repository.
+
+You may only create or edit files under src/ and tests/. Do not modify SPEC.md, .loop/, or any other paths.
+
+Requirements:
+- Implement src/hello.py with:
+    def hello(name: str = "World") -> str
+  returning "Hello, <name>!"
+- Strip surrounding whitespace from name.
+- If name is empty or whitespace-only after stripping, fall back to "World".
+- hello() with no arguments must return "Hello, World!"
+- CLI: `python3 -m src.hello [name]` must print the greeting and a newline.
+  With no argument, print "Hello, World!".
+  If multiple arguments are given, join them with a single space and treat that as the name.
+- Write tests in tests/test_hello.py using the standard library unittest module only.
+  Cover all acceptance criteria listed in SPEC.md, including CLI tests.
+- Keep or add src/__init__.py and tests/__init__.py if needed.
+
+Do not run the test suite yourself. Do not install packages. When finished, briefly list the files you created or changed.

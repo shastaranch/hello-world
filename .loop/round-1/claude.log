@@ -1,0 +1,10 @@
+I wrote the function, the CLI and the tests. As you asked, I haven't run the test suite, so I haven't confirmed that they pass.
+
+**Files created:**
+- `src/hello.py`: the `hello(name="World")` function and the CLI for `python3 -m src.hello [name]`. The CLI joins multiple arguments with a single space and prints the greeting with a trailing newline.
+- `tests/test_hello.py`: `unittest` tests for the seven acceptance criteria in SPEC.md. I also added two CLI tests: one where several arguments are joined into one name, and one where a whitespace-only argument falls back to "World". The CLI tests start the program as a separate process from the repo root.
+
+**Files unchanged:** `src/__init__.py` and `tests/__init__.py` were already there, so I left them alone.
+
+The command to run the tests is `python3 -m unittest discover -s tests -v`.
+CLAUDE_EXIT=0
